@@ -29,3 +29,10 @@ the purpose and the licence boundary; there is no app yet.
 - No personal data in tracked files (names, paths like `/Users/…`, hostnames, keys, passwords).
 - Claims need a source; unverified statements are marked **OPEN**.
 - Dependencies exact (`pubspec.lock` checked in) and at least 14 days old.
+- What users notice goes into `CHANGELOG.md` under `[Unreleased]`, in the commit that changes it.
+
+## Releases
+
+A tag `vX.Y.Z` on a commit of `main` that passed CI runs `.github/workflows/release.yml`, which waits once for a
+maintainer's approval. It refuses while there is no app; building, signing and publishing the apps is **OPEN**. Before the
+first tag the environment `release` needs a reviewer (falkoss/starterpack, `docs/setup.md`, step 10).
